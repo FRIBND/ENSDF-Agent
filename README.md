@@ -18,8 +18,6 @@ Install from the source:
 
 Done. You do not need to read the rest of this section.
 
-Currently, it jumps to the Extensions panel after Step 3, but the installation is complete and the plugin is ready to use.
-
 Occasionally, VS Code displays an error message `Failed to install plugin` without a clear reason.
 
 Alternatively,
