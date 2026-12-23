@@ -8,25 +8,23 @@ Open-source release: [github.com/FRIBND/ENSDF-Agent](https://github.com/FRIBND/E
 
 ## Installation
 
-Install from the source:
-
-1. Open the VS Code Command Palette:
-   - Windows/Linux: `Ctrl + Shift + P`
-   - macOS: `Cmd + Shift + P`
-2. Type **Chat: Install Plugin from Source** and press Enter.
-3. Enter `FRIBND/ENSDF-Agent` and press Enter.
-
-Done. You do not need to read the rest of this section.
-
-Occasionally, VS Code displays an error message `Failed to install plugin` without a clear reason.
-
-Alternatively,
 1. Open the VS Code Command Palette:
    - Windows/Linux: `Ctrl + Shift + P`
    - macOS: `Cmd + Shift + P`
 2. Type **Chat: Open Customizations** and press Enter.
 3. Select **Plugins**, and click either the **+** button on the right side of **User** (profile-wide) or **Workspace** (current workspace).
 4. Enter `FRIBND/ENSDF-Agent` and press Enter.
+
+Alternatively, 
+1. Open the VS Code Command Palette:
+   - Windows/Linux: `Ctrl + Shift + P`
+   - macOS: `Cmd + Shift + P`
+2. Type **Chat: Install Plugin from Source** and press Enter.
+3. Enter `FRIBND/ENSDF-Agent` and press Enter.
+
+Unfortunately, plugins installed from the source will not be automatically updated.
+
+Occasionally, VS Code displays an error message `Failed to install plugin` without a clear reason.
 
 ## Recommended Settings
 Open **Preferences: Open User Settings (JSON)** in VS Code and copy the desired json commands from `C:\Users\<YourUsername>\.copilot\installed-plugins\_direct\FRIBND--ENSDF-Agent\vscode-settings.json` shipped with the plugin.
